@@ -1,4 +1,4 @@
-As of the time of the updating of this wiki, these features are supported by the engine:
+At the time of updating of this wiki, these features are supported by the engine:
 
 * basic ray casting
 * Displaying the 2D map alongside the 3D rendering
